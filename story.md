@@ -3,6 +3,11 @@ layout: default
 title: Data Story
 ---
 
+<style>
+  p, li { color: #1a1a1a; font-size: 1.1rem; line-height: 1.65; }
+  h1, h2 { color: #1f3864; }
+</style>
+
 # Same Grant, Different Outcomes: Pell Graduation Rates at HBCUs and Other Colleges
 
 ## Executive Summary
