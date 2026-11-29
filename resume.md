@@ -3,8 +3,8 @@ layout: default
 title: Resume
 ---
 
-
 [Home](/) · [amleset.abrhale1@bison.howard.edu](mailto:amleset.abrhale1@bison.howard.edu) · [LinkedIn](https://www.linkedin.com/in/amleset-abrhale-46b395452/) · [GitHub](https://github.com/amleab) · [Download PDF](Amleset_Abrhale_Resume.pdf)
+
 ## Summary
 
 Institutional research professional with over 15 years of experience in higher education data, statistical analysis, and federal reporting (IPEDS, NIH-NSF, NCES), turning complex data into insights for executive leadership using SQL, Python, R, Tableau, and Power BI. Master's student in Applied Data Science and Analytics at Howard University, focused on equity research and data storytelling.
@@ -39,7 +39,7 @@ September 2000 to July 2004
 Analyzed 2022–23 IPEDS data for 5,736 U.S. institutions to study how graduation rates of Pell Grant recipients differ by sector, level, and HBCU status. Used multiple linear regression in Python and found that a 14.7-point HBCU gap shrinks to near zero once the share of Pell students is accounted for.
 
 ### Same Grant, Different Outcomes: Interactive Data Story
-Designed a seven-slide data story in Flourish that moves from the sector gap to the HBCU gap, using color to guide attention to the key comparison. [View the live story](https://public.flourish.studio/story/3869663/)
+Designed an interactive data story in Flourish that moves from the sector gap to the HBCU gap, using color to guide attention to the key comparison. [View the live story](https://public.flourish.studio/story/3870348/)
 
 ### Equity Research on Black Male Enrollment, Howard University
 Conducted equity research on Black male enrollment at Howard University and peer institutions to identify disparities and assess institutional performance benchmarks. Presented findings at the American Educational Research Association (AERA) Annual Meeting 2026.
