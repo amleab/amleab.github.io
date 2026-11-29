@@ -1,5 +1,5 @@
 # Amleset Abrhale
-[**Resume**](resume.html) · [**Data Story**](story.html) · [LinkedIn](https://www.linkedin.com/in/amleset-abrhale-46b395452/) · [GitHub](https://github.com/amleab)
+[Resume](resume.html) · [Data Story](story.html) · [LinkedIn](https://www.linkedin.com/in/amleset-abrhale-46b395452/) · [GitHub](https://github.com/amleab)
 
 ## Applied Data Science & Analytics
 
