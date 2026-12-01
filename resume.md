@@ -7,7 +7,7 @@ title: Resume
 
 ## Summary
 
-Institutional research professional with over 15 years of experience in higher education data, statistical analysis, and federal reporting (IPEDS, NIH-NSF) and external reporting (U.S. News & World Report), turning complex data into insights for executive leadership using SQL, Python, R, Tableau, and Power BI. Master's student in Applied Data Science and Analytics at Howard University, focused on equity research and data storytelling.
+Institutional research professional with over 15 years of experience in higher education data, statistical analysis, and federal reporting (IPEDS, NIH-NSF) and external reporting (U.S. News & World Report, AAUP), turning complex data into insights for executive leadership using SQL, Python, R, Tableau, and Power BI. Master's student in Applied Data Science and Analytics at Howard University, focused on equity research and data storytelling.
 
 ## Education
 
@@ -31,7 +31,7 @@ September 2000 to July 2004
 - **Data visualization:** Tableau, Power BI, Flourish
 - **Databases and systems:** Oracle, MySQL, Banner, Workday Student
 - **Methods:** statistical analysis, predictive modeling, machine learning, survey design, equity research
-- **Reporting and compliance:** dashboard development, executive reporting, federal reporting (IPEDS, NIH-NSF), external reporting (U.S. News & World Report), data governance
+- **Reporting and compliance:** dashboard development, executive reporting, federal reporting (IPEDS, NIH-NSF), external reporting (U.S. News & World Report, AAUP), data governance
 
 ## Projects
 
@@ -42,7 +42,7 @@ Analyzed 2022–23 IPEDS data for 2,766 U.S. institutions to study how graduatio
 Designed an interactive data story in Flourish that moves from the sector gap to the HBCU gap, using color to guide attention to the key comparison. [View the live story](https://public.flourish.studio/story/3870348/)
 
 ### Equity Research on Black Male Enrollment, Howard University
-Conducted equity research on Black male enrollment at Howard University and peer institutions to identify disparities and assess institutional performance benchmarks. Presented findings at the American Educational Research Association (AERA) Annual Meeting 2026.
+Conducted equity research on Black male enrollment at Howard University and peer institutions to identify disparities and assess institutional performance benchmarks. Co-presented findings at the American Educational Research Association (AERA) Annual Meeting 2026.
 
 ## Professional Experience
 
@@ -51,7 +51,7 @@ July 2023 to present
 - Extract, validate, and analyze institutional data with SQL queries from Banner systems, ensuring accuracy and consistency across reporting platforms.
 - Develop and deliver weekly enrollment reports for executive leadership (Provost), highlighting trends and strategic recommendations.
 - Design and maintain interactive Tableau and Power BI dashboards supporting enrollment management, admissions decisions, and academic program evaluation.
-- Lead compliance and accuracy for IPEDS submissions and manage federal and external reporting, including NIH-NSF (GSS), U.S. News & World Report, NPSAS, Project Success, and the Higher Education Licensure Commission.
+- Lead compliance and accuracy for IPEDS submissions and manage federal and external reporting, including NIH-NSF (GSS), U.S. News & World Report, AAUP, NPSAS, Project Success, and the Higher Education Licensure Commission.
 - Serve as Workday Student Report Writer, developing and maintaining operational and academic reports used institution-wide.
 - Collaborate with the National Center for Education Statistics (NCES) Data Institute research group on national education data analysis projects.
 - Provide student outcome and performance analytics supporting grant acquisition and academic program accreditation.
@@ -86,4 +86,4 @@ September 2004 to August 2011
 
 ## Professional Associations and Conferences
 
-Association for Institutional Research (AIR Forum), 2017–2019 and 2023 | Achieving the Dream Conference, 2017–2019 | Tableau Conference, 2023 | NEAIR Conference, 2023 | MdAIR Conference, 2024 | AERA Annual Meeting, 2026
+Association for Institutional Research (AIR Forum), 2017–2019, 2023, and 2026 (co-presenter) | Achieving the Dream Conference, 2017–2019 | Tableau Conference, 2023 | NEAIR Conference, 2023 and 2026 | MdAIR Conference, 2024 | AERA Annual Meeting, 2026 (co-presenter)
