@@ -3,15 +3,11 @@ layout: default
 title: Resume
 ---
 
-# Amleset Abrhale
-
-[Home](/) | [amleset.abrhale1@bison.howard.edu](mailto:amleset.abrhale1@bison.howard.edu) | [LinkedIn](https://www.linkedin.com/in/amleset-abrhale-46b395452/) | [GitHub](https://github.com/amleab)
-
-[Download PDF](Amleset_Abrhale_Resume.pdf)
+[Home](/) · [amleset.abrhale1@bison.howard.edu](mailto:amleset.abrhale1@bison.howard.edu) · [LinkedIn](https://www.linkedin.com/in/amleset-abrhale-46b395452/) · [GitHub](https://github.com/amleab) · [Download PDF](Amleset_Abrhale_Resume.pdf)
 
 ## Summary
 
-Institutional research professional with over 15 years of experience in higher education data, statistical analysis, and federal reporting (IPEDS, NIH-NSF, NCES), turning complex data into insights for executive leadership using SQL, Python, R, Tableau, and Power BI. Master's student in Applied Data Science and Analytics at Howard University, focused on equity research and data storytelling.
+Institutional research professional with over 15 years of experience in higher education data, statistical analysis, and federal reporting (IPEDS, NIH-NSF) and external reporting (U.S. News & World Report), turning complex data into insights for executive leadership using SQL, Python, R, Tableau, and Power BI. Master's student in Applied Data Science and Analytics at Howard University, focused on equity research and data storytelling.
 
 ## Education
 
@@ -35,15 +31,15 @@ September 2000 to July 2004
 - **Data visualization:** Tableau, Power BI, Flourish
 - **Databases and systems:** Oracle, MySQL, Banner, Workday Student
 - **Methods:** statistical analysis, predictive modeling, machine learning, survey design, equity research
-- **Reporting and compliance:** dashboard development, executive reporting, federal reporting (IPEDS, NIH-NSF, NCES), data governance
+- **Reporting and compliance:** dashboard development, executive reporting, federal reporting (IPEDS, NIH-NSF), external reporting (U.S. News & World Report), data governance
 
 ## Projects
 
 ### Pell Grant Graduation Outcomes at HBCUs and Other Institutions
-Analyzed 2022–23 IPEDS data for 5,736 U.S. institutions to study how graduation rates of Pell Grant recipients differ by sector, level, and HBCU status. Used multiple linear regression in Python and found that a 14.7-point HBCU gap shrinks to near zero once the share of Pell students is accounted for.
+Analyzed 2022–23 IPEDS data for 2,766 U.S. institutions to study how graduation rates of Pell Grant recipients differ by sector, level, and HBCU status. Used multiple linear regression in Python and found that a 15.3-point HBCU gap shrinks to near zero once the share of Pell students is accounted for.
 
 ### Same Grant, Different Outcomes: Interactive Data Story
-Designed a seven-slide data story in Flourish that moves from the sector gap to the HBCU gap, using color to guide attention to the key comparison. [View the live story](https://public.flourish.studio/story/3869663/)
+Designed an interactive data story in Flourish that moves from the sector gap to the HBCU gap, using color to guide attention to the key comparison. [View the live story](https://public.flourish.studio/story/3870348/)
 
 ### Equity Research on Black Male Enrollment, Howard University
 Conducted equity research on Black male enrollment at Howard University and peer institutions to identify disparities and assess institutional performance benchmarks. Presented findings at the American Educational Research Association (AERA) Annual Meeting 2026.
