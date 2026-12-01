@@ -9,7 +9,6 @@ title: Amleset Abrhale | Data Science Portfolio
   a { color: #0b5cad; font-weight: 600; text-decoration: underline; }
 </style>
 
-# Amleset Abrhale
 **Data Science Portfolio** | MS candidate, Applied Data Science and Analytics, Howard University
 
 [Home](/) · [Statistics](#1-statistics-the-retrospective) · [Machine Learning](#2-machine-learning-the-prediction) · [Social Justice](#3-computational-social-justice-the-impact) · [Data Story](#4-data-storytelling-the-visual) · [Resume](resume.html)
